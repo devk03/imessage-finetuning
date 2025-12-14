@@ -1,0 +1,7 @@
+# Place your chat.db file in this folder
+# 
+# Quick command:
+#   sudo cp ~/Library/Messages/chat.db ./chat_db_goes_here/
+# 
+# That's all you need to do! The scripts will find it automatically.
+

@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv/
+
+# Database files (user's personal iMessage data)
+chat_db_goes_here/*.db
+chat_db_goes_here/*.db-shm
+chat_db_goes_here/*.db-wal
+
+# Generated datasets
+data_set/*.jsonl
+
+# Model adapters (trained weights) - organized by model
+adapters/*/*.safetensors
+!adapters/*/adapter_config.json
+
+# Temporary adapter loader
+_temp_adapter_loader/
+
+# macOS
+.DS_Store

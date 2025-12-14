@@ -37,7 +37,7 @@ cd
 **Place `chat.db` in the `chat_db_goes_here/` folder:**
 
 ```bash
-cp ~/Library/Messages/chat.db ./chat_db_goes_here/
+sudo cp ~/Library/Messages/chat.db ./chat_db_goes_here/
 ```
 
 ⚠️ **Note:** You may need to grant Terminal "Full Disk Access" in System Preferences → Security & Privacy → Privacy → Full Disk Access.
